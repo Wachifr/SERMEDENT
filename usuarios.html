@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Usuarios - SERMEDENT</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body style="display:flex; justify-content:center; align-items:center; height:100vh;">
+
+    <div class="modal-content">
+        <h2>Registrar Usuario</h2>
+
+        <form id="formUsuario">
+            <input type="text" id="nuevoUsuario" placeholder="Usuario" required>
+            <input type="password" id="nuevoPassword" placeholder="Contraseña" required>
+
+            <select id="nuevoRol" required>
+                <option value="">Seleccione rol</option>
+                <option value="administrador">Administrador</option>
+                <option value="medico">Médico</option>
+                <option value="recepcionista">Recepcionista</option>
+            </select>
+
+            <button type="submit">Registrar</button>
+        </form>
+
+        <p id="mensajeUsuario"></p>
+
+        <br>
+        <a href="index.html">← Volver</a>
+    </div>
+
+    <script src="js/usuarios.js"></script>
+
+</body>
+
+</html>
